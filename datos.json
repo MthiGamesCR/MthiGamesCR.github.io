@@ -85,10 +85,10 @@
     },
     {
       "id": "carmelita",
-      "nombre": "AD Carmelita",
-      "pais": "Costa Rica",
-      "estado": "Pendiente de licencia",
-      "licenciado": false,
+      "nombre": "SD Logroñés",
+      "pais": "España",
+      "estado": "Club Oficial Licenciado",
+      "licenciado": true,
       "escudo": "escudo-generico.svg",
       "tipo": "federado"
     },
@@ -144,15 +144,6 @@
       "estado": "Pendiente de licencia",
       "licenciado": false,
       "escudo": "escudo-generico.svg",
-      "tipo": "federado"
-    },
-    {
-      "id": "logrones",
-      "nombre": "SD Logroñés",
-      "pais": "España",
-      "estado": "Club Oficial Licenciado",
-      "licenciado": true,
-      "escudo": "escudos/sdlogros.png",
       "tipo": "federado"
     },
     {
