@@ -150,9 +150,9 @@
       "id": "logrones",
       "nombre": "SD Logroñés",
       "pais": "España",
-      "estado": "Pendiente de licencia",
-      "licenciado": false,
-      "escudo": "escudo-generico.svg",
+      "estado": "Club Oficial Licenciado",
+      "licenciado": true,
+      "escudo": "escudos/sdlogros.png",
       "tipo": "federado"
     },
     {
